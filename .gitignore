@@ -2,6 +2,7 @@
 /src/Nova16/
 /src/Nova32/
 /src/Nova64/
+/src/Nova128/
 /src/*.mcworld
 __pycache__/
 *.pyc
