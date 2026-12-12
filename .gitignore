@@ -1,0 +1,7 @@
+/src/NovaStation/
+/src/Nova16/
+/src/Nova32/
+/src/Nova64/
+/src/*.mcworld
+__pycache__/
+*.pyc
